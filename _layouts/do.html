@@ -69,6 +69,9 @@ layout: default
   </ul>
   {% endif %}
 
+  {% if page.extraLinks %}<h2 class="group-title">📊 더 자세한 통계</h2>
+  <div class="chip-row">{% for l in page.extraLinks %}<a class="chip" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</div>{% endif %}
+
   {% include faq.html %}
 
   <div class="tip-box">
